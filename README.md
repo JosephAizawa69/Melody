@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/melody-icon.png" alt="Melody, MP3/MP4 Downloader icon" width="112" />
+</p>
+
 # Melody, MP3/MP4 Downloader
 
 A chill, fast, modern YouTube to MP3 and MP4 downloader for **Android (`arm64-v8a` only)** built with **Kotlin**, **Jetpack Compose**, **Material 3**, **yt-dlp**, **FFmpeg**, and **aria2c**.
