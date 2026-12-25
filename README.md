@@ -12,6 +12,16 @@ Created and maintained by **Joseph Aizawa**
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="assets/screenshots/home-light.jpg" alt="Melody Home Screen (Light)" width="30%" />
+  &nbsp;
+  <img src="assets/screenshots/quick-share-popup.jpg" alt="Liquid Glass Quick Download Pop-Up over YouTube" width="30%" />
+  &nbsp;
+  <img src="assets/screenshots/settings-dark.jpg" alt="Melody Settings (Dark Theme & 120 Hz)" width="30%" />
+</p>
+
 ## Features
 - **On-device `yt-dlp` (`2026.12.12`) + `aria2c` (16 connections) + slim standalone `FFmpeg`** — no external server needed.
 - **MP3 Audio & MP4 Video** — defaults to highest available quality (`320 kbps` MP3, `1080p` MP4) with automatic step-down fallback and live read-only estimated file sizes.
