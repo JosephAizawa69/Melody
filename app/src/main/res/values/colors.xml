@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="melody_blue_primary">#0D6EFF</color>
+    <color name="melody_blue_vibrant">#00A6FF</color>
+    <color name="melody_white">#FFFFFF</color>
+    <color name="melody_black">#090E1A</color>
+</resources>

@@ -1,0 +1,20 @@
+# Private signing keys & passwords (NEVER upload to GitHub!)
+signing/
+keystore.properties
+*.jks
+*.keystore
+local.properties
+
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*.apk
+*.aab
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
